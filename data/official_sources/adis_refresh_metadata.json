@@ -2,7 +2,7 @@
   "source": "ADIS",
   "url": "https://webgate.ec.europa.eu/tracesnt/adis/public/notification/outbreaks-current-year-report",
   "country": "Italy",
-  "generated_at": "2026-12-25T09:21:32.812773+00:00",
+  "generated_at": "2026-12-26T08:55:26.279075+00:00",
   "response_content_type": "application/pdf",
   "response_size": 579095,
   "parser_mode": "",
